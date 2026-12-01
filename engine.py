@@ -71,7 +71,7 @@ def get_gemini_advice(parsed: dict, gemini_key: str) -> str:
         )
 
     response = client.models.generate_content(
-        model="gemini-3.1-flash-lite",
+        model="gemini-3.5-flash",
         contents=prompt,
     )
     return response.text
