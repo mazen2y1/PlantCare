@@ -2,7 +2,7 @@
 
 **PlantsCare** is an end-to-end AI web application that diagnoses plant leaf diseases from images and uses **Google Gemini** to turn the model's prediction into clear, actionable care or treatment advice.
 
- **Live App (Streamlit):** `[https://plantcare-cmeeezujeh4oz5jnnxo9aj.streamlit.app]`  
+ **Live App (Streamlit):** (https://plantcare-cmeeezujeh4oz5jnnxo9aj.streamlit.app)  
  **Model (Hugging Face):** [`mazen89/PlanetCare`] (https://huggingface.co/spaces/mazen89/PlantCare)
 
 ---
