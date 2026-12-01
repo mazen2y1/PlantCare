@@ -62,12 +62,12 @@ def get_gemini_advice(parsed: dict, gemini_key: str) -> str:
     if parsed["is_healthy"]:
         prompt = (
             f"Plant: {parsed['plant']} (Healthy). "
-            "Give 3 short bullet points for care and prevention. No intro."
+            "Give 3 short bullet points for care and prevention in two language English first then Arabic. No intro."
         )
     else:
         prompt = (
             f"Plant: {parsed['plant']}, Disease: {parsed['condition']}. "
-            "Give a 1-line description and 3 short bullet points for treatment. No intro."
+            "Give a 1-line description and 3 short bullet points for treatmentin two language English first then Arabic. No intro."
         )
 
     response = client.models.generate_content(
