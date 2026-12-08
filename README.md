@@ -81,13 +81,3 @@ streamlit run app.py
 ```
 
 ---
-
-## Project Structure
-
-```text
-├── app.py                 # Streamlit app (HF Space API + Gemini response layer)
-├── hf_space/
-│   ├── app.py             # Gradio inference backend (Hugging Face Space)
-│   └── requirements.txt   # Backend dependencies
-└── notebook/              # Kaggle training notebook (VGG16 fine-tuning)
-```

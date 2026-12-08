@@ -14,7 +14,7 @@ if uploaded_file:
 
     if st.button("Diagnose"):
         if not gemini_key:
-            st.error("Missing GEMINI_API_KEY.")
+            st.error("Missing GEMINI_API_KEY")
             st.stop()
 
         with st.spinner("Analyzing..."):
